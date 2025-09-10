@@ -1,4 +1,4 @@
-package repeat;
+package algorithm;
 
 import java.util.Scanner;
 
